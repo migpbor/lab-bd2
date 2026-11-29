@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+
+  <entry key="dbms">sqlite</entry>
+  <entry key="driver">org.sqlite.JDBC</entry>
+  <entry key="database_name">/home/miguel/Projects/university/lab-bd2/JDBCTutorialv2/ib2.db</entry>
+  <entry key="user_name"></entry>
+  <entry key="password"></entry>
+
+</properties>

@@ -1,0 +1,6 @@
+numero_debito	valor_debito	motivo_debito	data_debito	numero_conta	nome_agencia	nome_cliente
+3000	120.50	1	2014-02-10	46248	UFU	Carla Soares Sousa
+3001	75.00	2	2014-02-10	26892	Glória	Carolina Soares Souza
+3002	310.25	3	2014-02-11	70044	Cidade Jardim	Eurides Alves da Silva
+3003	45.90	4	2014-02-11	759	Pampulha	Pedro Alvares Sousa
+3004	980.00	5	2014-02-12	34526	Central	Marcos Andrade
