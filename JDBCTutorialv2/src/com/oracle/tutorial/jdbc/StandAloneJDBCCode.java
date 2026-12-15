@@ -16,13 +16,13 @@ public class StandAloneJDBCCode {
             if (dbms.equalsIgnoreCase("PostgreSQL")) {
                 // Ajuste usuário, senha, porta e nome do banco conforme sua configuração
                 connectionProps.put("user", "postgres");
-                connectionProps.put("password", "senha");
-                currentUrlString = "jdbc:postgresql://localhost:5432/ib2";
+                connectionProps.put("password", "postgres");
+                currentUrlString = "jdbc:postgresql://localhost:5432/IB2";
                 con = DriverManager.getConnection(currentUrlString, connectionProps);
 
             } else if (dbms.equalsIgnoreCase("SQLite")) {
                 // Ajuste o caminho para o arquivo do banco SQLite IB2
-                currentUrlString = "jdbc:sqlite:ib2.db";
+                currentUrlString = "jdbc:sqlite:/home/miguel/Projects/university/lab-bd2/JDBCTutorialv2/ib2.db";
                 con = DriverManager.getConnection(currentUrlString);
 
             } else {
